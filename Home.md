@@ -1,3 +1,1 @@
-Welcome to the PD2-QuickChat wiki!
-
-Here you will find information on how to customize your radial menus.
+Moved to https://rocketburd.gitbook.io/quickchat-documentation-home/ since the GitHub domain is banned in some regions
